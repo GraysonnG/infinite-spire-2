@@ -1,6 +1,6 @@
 ﻿Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio 2012
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EndlessModeRedux", "EndlessModeRedux.csproj", "{072429F5-D878-4B6D-9611-0072D7D5050E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InfiniteSpire2", "InfiniteSpire2.csproj", "{072429F5-D878-4B6D-9611-0072D7D5050E}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

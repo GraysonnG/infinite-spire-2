@@ -10,10 +10,10 @@ config_version=5
 
 [application]
 
-config/name="EndlessModeRedux"
+config/name="InfiniteSpire2"
 config/features=PackedStringArray("4.5", "C#", "Forward Plus")
 config/icon="res://icon.svg"
 
 [dotnet]
 
-project/assembly_name="EndlessModeRedux"
+project/assembly_name="InfiniteSpire2"

@@ -6,7 +6,7 @@ using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Multiplayer.Game;
 using MegaCrit.Sts2.Core.Runs;
 
-namespace EndlessModeRedux.patches;
+namespace InfiniteSpire.patches;
 
 [HarmonyPatch(typeof(RunManager), nameof(RunManager.EnterNextAct))]
 public class EnterNextActPatch
@@ -14,7 +14,7 @@ public class EnterNextActPatch
     [HarmonyPrefix]
     public static bool Postfix(RunManager __instance)
     {
-        EndlessModeRedux.InternalActCount++;
+        InfiniteSpire.InternalActCount++;
         Log.Info("Patch EnterNextAct Running...");
         RunState? state = Traverse.Create(__instance)
             .Property<RunState?>("State")
@@ -23,7 +23,7 @@ public class EnterNextActPatch
         Log.Info("Patch EnterNextAct After Grabbing the state");
         var allAncientSize = ModelDb.AllAncients.Count();
 
-        if (EndlessModeRedux.EndlessEnabled && state != null && state.CurrentActIndex >= state.Acts.Count - 1)
+        if (InfiniteSpire.EndlessEnabled && state != null && state.CurrentActIndex >= state.Acts.Count - 1)
         {
             using (new NetLoadingHandle(__instance.NetService))
             {
@@ -34,19 +34,19 @@ public class EnterNextActPatch
                 .Property<IEnumerable<AncientEventModel>>("AllAncients")
                 .Value = [
                 ModelDb.AllAncients.ToArray()[
-                    EndlessModeRedux.EndlessRngSet.ActRng.NextInt(allAncientSize)]
+                    InfiniteSpire.RngSet.ActRng.NextInt(allAncientSize)]
             ];
 
             return false;
         }
 
-        if (state != null && EndlessModeRedux.InternalActCount >= state.Acts.Count)
+        if (state != null && InfiniteSpire.InternalActCount >= state.Acts.Count)
         {
             Traverse.Create(state?.Act.AllAncients)
                 .Property<IEnumerable<AncientEventModel>>("AllAncients")
                 .Value = [
                 ModelDb.AllAncients.ToArray()[
-                    EndlessModeRedux.EndlessRngSet.ActRng.NextInt(allAncientSize)]
+                    InfiniteSpire.RngSet.ActRng.NextInt(allAncientSize)]
             ];
         }
         

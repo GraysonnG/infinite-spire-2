@@ -1,16 +1,16 @@
 using System;
 
-namespace EndlessModeRedux;
+namespace InfiniteSpire;
 
-public struct EndlessModeRedux
+public struct InfiniteSpire
 {
     public static bool EndlessEnabled = true;
-    public static EndlessRngSet EndlessRngSet;
+    public static InfiniteSpireRngSet RngSet;
     public static uint InternalActCount = 0;
 
     public static void initRng(uint seed)
     {
-        EndlessRngSet = new EndlessRngSet(seed);
+        RngSet = new InfiniteSpireRngSet(seed);
     }
     
 }
