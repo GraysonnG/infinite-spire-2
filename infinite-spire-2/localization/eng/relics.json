@@ -1,11 +1,11 @@
 {
   "GRAVE_LOCKET.title": "Grave Locket",
-  "GRAVE_LOCKET.description": "Todo",
+  "GRAVE_LOCKET.description": "Doubles Incoming Damage. Gain a [purple]Black[/purple] card reward.",
   "GRAVE_LOCKET.flavor": "Todo",
   "UMBRAL_EFFIGY.title": "Umbral Effigy",
-  "UMBRAL_EFFIGY.description": "Todo",
+  "UMBRAL_EFFIGY.description": "Doubles enemy Max HP. Gain a [purple]Black[/purple] card reward.",
   "UMBRAL_EFFIGY.flavor": "Todo",
   "VEILSHARD.title": "Veilshard",
-  "VEILSHARD.description": "Todo",
+  "VEILSHARD.description": "Whenever a card is drawn during your turn, lose [blue]1[/blue] hp. Gain a [purple]Black[/purple] card reward.",
   "VEILSHARD.flavor": "Todo"
 }

@@ -18,7 +18,6 @@ public class EnterNextActPatch
     [HarmonyPrefix]
     public static bool InterceptNewAct(RunManager __instance, ref Task __result)
     {
-        InfiniteSpire.InternalActCount++;
         InfiniteSpire.Logger.Info("Patch EnterNextAct Running...");
         RunState? state = Traverse.Create(__instance)
             .Property<RunState?>("State")

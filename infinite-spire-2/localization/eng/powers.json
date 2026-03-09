@@ -1,0 +1,5 @@
+{
+  "REWIND_SICKNESS_POWER.title": "Rewind Sickness",
+  "REWIND_SICKNESS_POWER.description": "Creatures with Rewind Sickness take [blue]100%[/blue] more damage from Attacks.",
+  "REWIND_SICKNESS_POWER.smartDescription": "Receive [blue]{DamageIncrease:percentMore()}%[/blue] more damage from Attacks."
+}

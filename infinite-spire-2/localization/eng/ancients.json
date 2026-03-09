@@ -1,5 +1,27 @@
 {
   "AVHARI.title": "Avhari",
   "AVHARI.epithet": "The Primordial",
-  "AVHARI.talk.ANY.0-0r.ancient": "Hello I am weird"
+  "AVHARI.talk.firstVisitEver.0-0.ancient": "I am Avhari, the infinite primordial.",
+  "AVHARI.talk.ANY.0-0.ancient": "Back again are you?",
+  "AVHARI.talk.ANY.1-0.ancient": "You return to me once gain...",
+  "AVHARI.talk.ANY.2-0.ancient": "Hmm...",
+  "AVHARI.talk.DEFECT.0-0.ancient": "[PLACEHOLDER]",
+  "AVHARI.talk.DEFECT.1-0.ancient": "[PLACEHOLDER]",
+  "AVHARI.talk.DEFECT.2-0.ancient": "[PLACEHOLDER]",
+  "AVHARI.talk.IRONCLAD.0-0.ancient": "A warrior, KEKEKEKE, you're mine now!",
+  "AVHARI.talk.IRONCLAD.0-0.next": "Attack",
+  "AVHARI.talk.IRONCLAD.0-1.char": "[i][font_size=22]The Ironclad swings his sword.[/font_size][/i]",
+  "AVHARI.talk.IRONCLAD.0-1.next": "Continue",
+  "AVHARI.talk.IRONCLAD.0-2.ancient": "[sine]KEKEKEKE[/sine]",
+  "AVHARI.talk.IRONCLAD.1-0.ancient": "[PLACEHOLDER]",
+  "AVHARI.talk.IRONCLAD.2-0.ancient": "[PLACEHOLDER]",
+  "AVHARI.talk.SILENT.0-0.ancient": "[PLACEHOLDER]",
+  "AVHARI.talk.SILENT.1-0.ancient": "[PLACEHOLDER]",
+  "AVHARI.talk.SILENT.2-0.ancient": "[PLACEHOLDER]",
+  "AVHARI.talk.REGENT.0-0.ancient": "[PLACEHOLDER]",
+  "AVHARI.talk.REGENT.1-0.ancient": "[PLACEHOLDER]",
+  "AVHARI.talk.REGENT.2-0.ancient": "[PLACEHOLDER]",
+  "AVHARI.talk.NECROBINDER.0-0.ancient": "[PLACEHOLDER]",
+  "AVHARI.talk.NECROBINDER.1-0.ancient": "[PLACEHOLDER]",
+  "AVHARI.talk.NECROBINDER.2-0.ancient": "[PLACEHOLDER]"
 }
