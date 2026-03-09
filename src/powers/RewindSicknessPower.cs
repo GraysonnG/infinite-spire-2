@@ -11,7 +11,7 @@ namespace InfiniteSpire.powers;
 public class RewindSicknessPower : PowerModel
 {
     private const string DamageVar = "DamageIncrease";
-    public override PowerType Type => PowerType.Debuff;
+    public override PowerType Type => PowerType.None;
     public override PowerStackType StackType => PowerStackType.Counter;
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [new(DamageVar, 2.0m)];

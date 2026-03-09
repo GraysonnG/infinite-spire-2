@@ -1,5 +1,11 @@
 {
   "REWIND_SICKNESS_POWER.title": "Rewind Sickness",
   "REWIND_SICKNESS_POWER.description": "Creatures with Rewind Sickness take [blue]100%[/blue] more damage from Attacks.",
-  "REWIND_SICKNESS_POWER.smartDescription": "Receive [blue]{DamageIncrease:percentMore()}%[/blue] more damage from Attacks."
+  "REWIND_SICKNESS_POWER.smartDescription": "Receive [blue]{Amount}00%[/blue] more damage from Attacks.",
+  "EVER_LARGER_POWER.title": "Ever Larger",
+  "EVER_LARGER_POWER.description": "Creatures with Ever Larger have [blue]100%[/blue] more Max HP.",
+  "EVER_LARGER_POWER.smartDescription": "This enemy has [blue]{Amount}00%[/blue] more Max HP.",
+  "CURSED_HAND_POWER.title": "Cursed Hand",
+  "CURSED_HAND_POWER.description": "Whenever you draw a card during your turn, lose [blue]1[/blue] HP.",
+  "CURSED_HAND_POWER.smartDescription": "Whenever you draw a card during your turn, lose [blue]{Amount}[/blue] HP."
 }
