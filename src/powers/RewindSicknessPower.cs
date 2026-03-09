@@ -16,7 +16,11 @@ public class RewindSicknessPower : PowerModel
 
     protected override IEnumerable<DynamicVar> CanonicalVars => [new(DamageVar, 2.0m)];
 
-    public override decimal ModifyDamageMultiplicative(Creature? target, decimal amount, ValueProp props, Creature? dealer,
+    public override decimal ModifyDamageMultiplicative(
+        Creature? target,
+        decimal amount,
+        ValueProp props,
+        Creature? dealer,
         CardModel? cardSource)
     {
         if (target != Owner || !props.IsPoweredAttack()) return 1m;
