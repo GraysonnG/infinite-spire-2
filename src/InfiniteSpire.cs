@@ -1,8 +1,4 @@
-using HarmonyLib;
-using InfiniteSpire.relics;
 using MegaCrit.Sts2.Core.Logging;
-using MegaCrit.Sts2.Core.Modding;
-using MegaCrit.Sts2.Core.Models.RelicPools;
 
 namespace InfiniteSpire;
 
@@ -19,5 +15,3 @@ public struct InfiniteSpire
         Logger.Info($"InfiniteSpire Rng Initialized with {seed}");
     }
 }
-
-
