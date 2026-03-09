@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using System.Linq;
+using Godot;
 using InfiniteSpire.relics;
 using MegaCrit.Sts2.Core.Entities.Ancients;
 using MegaCrit.Sts2.Core.Events;
@@ -9,6 +10,10 @@ namespace InfiniteSpire.ancients;
 
 public class Avhari : AncientEventModel
 {
+    public override Color ButtonColor => new Color(140, 0, 255);
+
+    public override Color DialogueColor => new Color(140, 0, 255);
+
     protected override IReadOnlyList<EventOption> GenerateInitialOptions()
     {
         return AllPossibleOptions.ToList();
@@ -27,15 +32,10 @@ public class Avhari : AncientEventModel
         return set;
     }
 
-    public override IEnumerable<EventOption> AllPossibleOptions
-    {
-        get
-        {
-            return [
-                RelicOption<Veilshard>(),
-                RelicOption<GraveLocket>(),
-                RelicOption<UmbralEffigy>(),
-            ];
-        }
-    }
+    public override IEnumerable<EventOption> AllPossibleOptions =>
+    [
+        RelicOption<Veilshard>(),
+        RelicOption<GraveLocket>(),
+        RelicOption<UmbralEffigy>(),
+    ];
 }

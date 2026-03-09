@@ -8,13 +8,15 @@ namespace InfiniteSpire;
 public class InfiniteSpireRngSet
 {
     private readonly Dictionary<InfiniteSpireRngType, Rng> _rngs = new Dictionary<InfiniteSpireRngType, Rng>();
+    private string StringSeed { get; }
     public uint Seed { get; }
 
     public Rng ActRng => GetRng(InfiniteSpireRngType.ActRng);
     
-    public InfiniteSpireRngSet(uint seed)
+    public InfiniteSpireRngSet(string seed)
     {
-        Seed = seed;
+        StringSeed = seed;
+        Seed = (uint) StringHelper.GetDeterministicHashCode(seed);
         foreach (var rngType in Enum.GetValues<InfiniteSpireRngType>())
             _rngs[rngType] = CreateRng(rngType);
     }
